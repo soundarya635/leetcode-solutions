@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/soundarya635/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0394-decode-string](https://github.com/soundarya635/leetcode-solutions/tree/master/0394-decode-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/soundarya635/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [0784-letter-case-permutation](https://github.com/soundarya635/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [1143-longest-common-subsequence](https://github.com/soundarya635/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/soundarya635/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1871-jump-game-vii](https://github.com/soundarya635/leetcode-solutions/tree/master/1871-jump-game-vii) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/soundarya635/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/soundarya635/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0784-letter-case-permutation](https://github.com/soundarya635/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 ## Memoization
 |  |
 | ------- |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/soundarya635/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/soundarya635/leetcode-solutions/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/soundarya635/leetcode-solutions/tree/master/0077-combinations) |
+| [0784-letter-case-permutation](https://github.com/soundarya635/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 ## Binary Search Tree
 |  |
 | ------- |
